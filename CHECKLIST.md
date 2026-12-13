@@ -20,13 +20,13 @@
   - 音源 · [歌曲宝（试听与下载页）](https://www.gequbao.com/music/261882)、[91FLAC（试听与下载页）](https://www.91flac.com/song/201566514)。发行名为《到时说爱我》。
 - [ ] 不值得 - 梦飞船
   - 音源 · [粉象牙（资源页）](https://www.shierjie.top/archives/7440)
-- [ ] 我只在乎你 - 邓丽君
+- [x] 我只在乎你 - 邓丽君 · [MP3](music/%E6%88%91%E5%8F%AA%E5%9C%A8%E4%B9%8E%E4%BD%A0%20-%20%E9%82%93%E4%B8%BD%E5%90%9B.mp3)
   - 音源 · [hifiei.com（资源页）](https://www.hifiei.com/thread-892.htm)、[粉象牙（资源页）](https://www.shierjie.top/archives/3897)
 - [ ] 棠棣赋 - 待确认
   - 音源 · [wusunku.com（资源页）](https://www.wusunku.com/music/15264.html)、[lovemusic520.com（资源页）](https://www.lovemusic520.com/detail/2611/49rjp8.html)。五月天阿信版为候选。
 - [ ] 醉赤壁 - 林俊杰
   - 音源 · [放屁音乐（试听与下载页）](https://www.fangpiw.com/music/11568838)、[hifiini.com（论坛帖）](https://www.hifiini.com/thread-245.htm)
-- [ ] 不死之身 - 林俊杰
+- [x] 不死之身 - 林俊杰 · [MP3](music/%E4%B8%8D%E6%AD%BB%E4%B9%8B%E8%BA%AB%20-%20%E6%9E%97%E4%BF%8A%E6%9D%B0.mp3)
   - 音源 · [IsFlac（试听与下载页）](https://www.isflac.com/songs/101018)、[歌曲宝（试听与下载页）](https://www.gequbao.com/music/8962224)
 - [ ] 鹿 - 待确认
   - 音源 · [歌曲宝（试听与下载页）](https://www.gequbao.com/music/204191)、[歌曲宝（试听与下载页）](https://www.gequbao.com/music/39714)。告五人《鹿》与尚雯婕《鹿 Be Free》均需比对。
@@ -35,8 +35,9 @@
 - [ ] 茶花开了该回家了 - 待确认
   - 音源 · [IN 音乐网（实测 MP3，3:00，2.8 MiB）](https://inmp3.com/song/549185137)、[OpenFlac（资源页）](https://www.openflac.com/songs/553433850)。王睿卓、加木版。
 - [ ] 加油 - 林俊杰
+  - 已有现场版 · [MP3](music/%E5%8A%A0%E6%B2%B9%EF%BC%88%E7%8E%B0%E5%9C%BA%E7%89%88%EF%BC%89%20-%20%E6%9E%97%E4%BF%8A%E6%9D%B0.mp3)
   - 音源 · [歌曲宝（试听与下载页）](https://www.gequbao.com/music/433373)
-- [ ] 当你 - 林俊杰
+- [x] 当你 - 林俊杰 · [MP3](music/%E5%BD%93%E4%BD%A0%20-%20%E6%9E%97%E4%BF%8A%E6%9D%B0.mp3)
   - 音源 · [下歌吧（资源页）](https://www.xiagebao.com/music/26749)
 - [ ] 转动 - 林俊杰
   - 音源 · [HiFiTi（论坛帖）](https://www.hifiti.com/thread-61895.htm)、[熊猫无损（资源页）](https://xmwav8.com/music/Xb39e5KoFstujJmGyA1AygA)
