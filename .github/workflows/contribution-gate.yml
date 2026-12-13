@@ -14,7 +14,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
-      - name: Route contributions and merge checklist edits
+      - name: Auto-merge community contributions
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -42,13 +42,20 @@ jobs:
           if head != event['pull_request']['head']['sha']:
               print('Skipping: newer revision exists')
               raise SystemExit(0)
-          files = api('/pulls/' + str(number) + '/files?per_page=100')
-          allowed = {'CHECKLIST.md'}
+          files = []
+          for page in range(1, 31):
+              batch = api('/pulls/' + str(number) + '/files?per_page=100&page=' + str(page))
+              files.extend(batch)
+              if len(batch) < 100 or len(files) >= pr['changed_files']:
+                  break
+          def allowed(path):
+              return path == 'CHECKLIST.md' or path.startswith('music/')
           if not files or len(files) != pr['changed_files'] or any(
-              f['filename'] not in allowed or f['status'] != 'modified' or f.get('previous_filename')
+              not allowed(f['filename']) or
+              (f.get('previous_filename') and not allowed(f['previous_filename']))
               for f in files
           ):
-              print('Manual review required: audio uploads and other non-checklist changes are not auto-merged')
+              print('Manual review required: PR includes protected files or incomplete file list')
               raise SystemExit(0)
           # Never execute or check out contributor code. Bind merge to reviewed head.
           latest = api('/pulls/' + str(number))
@@ -58,5 +65,5 @@ jobs:
           result = api('/pulls/' + str(number) + '/merge', {'sha': head, 'merge_method': 'squash'})
           if not result.get('merged'):
               raise SystemExit('Merge not completed')
-          print('Community Markdown update merged')
+          print('Community contribution merged')
           PY
