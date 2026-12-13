@@ -14,7 +14,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
-      - name: Validate and merge checklist edits
+      - name: Route contributions and merge checklist edits
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -37,20 +37,24 @@ jobs:
           pr = api('/pulls/' + str(number))
           head = pr['head']['sha']
           if pr['state'] != 'open' or pr['draft'] or pr['base']['ref'] != 'main':
-              raise SystemExit('Not an eligible open PR')
+              print('Skipping: not an eligible open PR')
+              raise SystemExit(0)
           if head != event['pull_request']['head']['sha']:
-              raise SystemExit('Newer revision exists')
+              print('Skipping: newer revision exists')
+              raise SystemExit(0)
           files = api('/pulls/' + str(number) + '/files?per_page=100')
           allowed = {'CHECKLIST.md'}
           if not files or len(files) != pr['changed_files'] or any(
               f['filename'] not in allowed or f['status'] != 'modified' or f.get('previous_filename')
               for f in files
           ):
-              raise SystemExit('Manual review required: only edits to community Markdown files qualify')
+              print('Manual review required: audio uploads and other non-checklist changes are not auto-merged')
+              raise SystemExit(0)
           # Never execute or check out contributor code. Bind merge to reviewed head.
           latest = api('/pulls/' + str(number))
           if latest['head']['sha'] != head or latest['base']['sha'] != pr['base']['sha'] or latest['base']['ref'] != 'main':
-              raise SystemExit('PR changed during validation')
+              print('Skipping: PR changed during validation')
+              raise SystemExit(0)
           result = api('/pulls/' + str(number) + '/merge', {'sha': head, 'merge_method': 'squash'})
           if not result.get('merged'):
               raise SystemExit('Merge not completed')
