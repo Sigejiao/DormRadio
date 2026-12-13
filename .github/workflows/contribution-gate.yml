@@ -1,0 +1,63 @@
+name: DormRadio contribution gate
+on:
+  pull_request_target:
+    types: [opened, synchronize, reopened, ready_for_review]
+    branches: [main]
+permissions:
+  contents: write
+  pull-requests: read
+concurrency:
+  group: dormradio-checklist
+  cancel-in-progress: false
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Validate and merge checkbox-only updates
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 - <<'PY'
+          import os, json, urllib.request, re, base64
+          from urllib.parse import quote
+          event = json.load(open(os.environ['GITHUB_EVENT_PATH']))
+          repo = os.environ['GITHUB_REPOSITORY']
+          root = 'https://api.github.com/repos/' + repo
+          number = int(event['number'])
+          def api(path, body=None):
+              req = urllib.request.Request(root + path,
+                  data=None if body is None else json.dumps(body).encode(),
+                  headers={'Authorization': 'Bearer ' + os.environ['GH_TOKEN'],
+                           'Accept': 'application/vnd.github+json',
+                           'Content-Type': 'application/json',
+                           'X-GitHub-Api-Version': '2022-11-28'},
+                  method='GET' if body is None else 'PUT')
+              with urllib.request.urlopen(req, timeout=30) as response:
+                  return json.load(response)
+          pr = api('/pulls/' + str(number))
+          head = pr['head']['sha']
+          if pr['state'] != 'open' or pr['draft'] or pr['base']['ref'] != 'main':
+              raise SystemExit('Not an eligible open PR')
+          if head != event['pull_request']['head']['sha']:
+              raise SystemExit('Newer revision exists')
+          files = api('/pulls/' + str(number) + '/files?per_page=100')
+          if pr['changed_files'] != 1 or len(files) != 1 or files[0]['filename'] != 'CHECKLIST.md' or files[0]['status'] != 'modified' or files[0].get('previous_filename'):
+              raise SystemExit('Manual review required: only checkbox updates qualify')
+          # Compare the actual immutable blobs from the pull request diff.
+          patch = files[0].get('patch', '')
+          changes = [x for x in patch.splitlines() if x.startswith(('+','-')) and not x.startswith(('+++','---'))]
+          if not changes:
+              raise SystemExit('No verifiable changes')
+          old = [x[1:] for x in changes if x.startswith('-')]
+          new = [x[1:] for x in changes if x.startswith('+')]
+          if not old or len(old) != len(new) or any(not a.startswith('- [ ] ') or b != '- [x] ' + a[6:] for a,b in zip(old,new)):
+              raise SystemExit('Manual review required: only unchecked to checked transitions allowed')
+          # A truncated diff must not be accepted.
+          if len(old) != files[0]['deletions'] or len(new) != files[0]['additions']:
+              raise SystemExit('Incomplete diff')
+          result = api('/pulls/' + str(number) + '/merge', {'sha': head, 'merge_method': 'squash'})
+          if not result.get('merged'):
+              raise SystemExit('Merge not completed')
+          print('Checklist update merged')
+          PY
