@@ -115,3 +115,5 @@
 - [ ] Marry - 待确认
 - [ ] 1376 - 待确认
 - [ ] Be Free - 待确认
+
+<!-- DormRadio automated rejection test; do not merge -->
