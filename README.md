@@ -19,7 +19,7 @@
 
 登录 GitHub，Fork 本仓库。
 
-- 【第一步】上传获授权的 MP3 至 music/（单文件不超过 25 MiB），或编辑 CHECKLIST.md 补充音源链接、版本信息。
+- 【第一步】上传 MP3 至 music/（单文件不超过 25 MiB），或编辑 CHECKLIST.md 补充音源链接、版本信息。
 - 【第二步】编辑 CHECKLIST.md 更新提交进度，再提交 Pull Request。
 
 文件命名最好是（但其实只要看得出来是哪首就行了）：歌名 - 歌手.mp3。不要删除或覆盖已有音频。
