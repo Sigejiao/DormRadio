@@ -15,13 +15,24 @@
 
 ## 参与方法
 
-方法1【推荐】. 登录 GitHub，Fork 本仓库，【第一步】上传获授权的 MP3 至 music/（单文件不超过 25 MiB），或编辑 CHECKLIST.md 补充音源链接、版本信息，【第二步】编辑 CHECKLIST.md 更新提交进度，再提交 Pull Request。文件命名：歌名 - 歌手.mp3。不要删除或覆盖已有音频。
+### 方法一【推荐】
+
+登录 GitHub，Fork 本仓库。
+
+- 【第一步】上传获授权的 MP3 至 music/（单文件不超过 25 MiB），或编辑 CHECKLIST.md 补充音源链接、版本信息。
+- 【第二步】编辑 CHECKLIST.md 更新提交进度，再提交 Pull Request。
+
+文件命名：歌名 - 歌手.mp3。不要删除或覆盖已有音频。
 
 \* 如果修改了 music/ 和 CHECKLIST.md 以外的文件，需要管理员审核，请勿修改。
 
-方法2. 加微信：SimbaWang_，直接发我
+### 方法二
 
-方法3. 邮箱 simba@xywang.org （但是我平时不怎么查看）
+加微信：SimbaWang_，直接发我
+
+### 方法三
+
+邮箱 simba@xywang.org （但是我平时不怎么查看）
 
 
 仅修改完成清单的 PR 可尝试自动合并；音频及其他文件仍由管理员处理。【请勿修改原始歌单、项目要求或自动化配置】❤️求你了。
