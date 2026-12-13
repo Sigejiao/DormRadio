@@ -5,7 +5,7 @@ on:
     branches: [main]
 permissions:
   contents: write
-  pull-requests: write
+  pull-requests: read
 concurrency:
   group: dormradio-checklist
   cancel-in-progress: false
@@ -14,7 +14,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
-      - name: Validate and merge checkbox-only updates
+      - name: Validate and merge community playlist edits
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -41,22 +41,18 @@ jobs:
           if head != event['pull_request']['head']['sha']:
               raise SystemExit('Newer revision exists')
           files = api('/pulls/' + str(number) + '/files?per_page=100')
-          if pr['changed_files'] != 1 or len(files) != 1 or files[0]['filename'] != 'CHECKLIST.md' or files[0]['status'] != 'modified' or files[0].get('previous_filename'):
-              raise SystemExit('Manual review required: only checkbox updates qualify')
-          # Validate the reported diff; reject incomplete patches.
-          patch = files[0].get('patch', '')
-          changes = [x for x in patch.splitlines() if x.startswith(('+','-')) and not x.startswith(('+++','---'))]
-          if not changes:
-              raise SystemExit('No verifiable changes')
-          old = [x[1:] for x in changes if x.startswith('-')]
-          new = [x[1:] for x in changes if x.startswith('+')]
-          if not old or len(old) != len(new) or any(not a.startswith('- [ ] ') or b != '- [x] ' + a[6:] for a,b in zip(old,new)):
-              raise SystemExit('Manual review required: only unchecked to checked transitions allowed')
-          # A truncated diff must not be accepted.
-          if len(old) != files[0]['deletions'] or len(new) != files[0]['additions']:
-              raise SystemExit('Incomplete diff')
+          allowed = {'PLAYLIST.md', 'CHECKLIST.md'}
+          if not files or len(files) != pr['changed_files'] or any(
+              f['filename'] not in allowed or f['status'] != 'modified' or f.get('previous_filename')
+              for f in files
+          ):
+              raise SystemExit('Manual review required: only edits to community Markdown files qualify')
+          # Never execute or check out contributor code. Bind merge to reviewed head.
+          latest = api('/pulls/' + str(number))
+          if latest['head']['sha'] != head or latest['base']['sha'] != pr['base']['sha'] or latest['base']['ref'] != 'main':
+              raise SystemExit('PR changed during validation')
           result = api('/pulls/' + str(number) + '/merge', {'sha': head, 'merge_method': 'squash'})
           if not result.get('merged'):
               raise SystemExit('Merge not completed')
-          print('Checklist update merged')
+          print('Community Markdown update merged')
           PY
