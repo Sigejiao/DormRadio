@@ -14,7 +14,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
-      - name: Validate and merge community playlist edits
+      - name: Validate and merge checklist edits
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -41,7 +41,7 @@ jobs:
           if head != event['pull_request']['head']['sha']:
               raise SystemExit('Newer revision exists')
           files = api('/pulls/' + str(number) + '/files?per_page=100')
-          allowed = {'PLAYLIST.md', 'CHECKLIST.md'}
+          allowed = {'CHECKLIST.md'}
           if not files or len(files) != pr['changed_files'] or any(
               f['filename'] not in allowed or f['status'] != 'modified' or f.get('previous_filename')
               for f in files
