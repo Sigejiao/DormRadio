@@ -60,7 +60,8 @@
 - [ ] 晚 - 柠安
 - [ ] 冬天的秘密 - 周传雄
 - [ ] 不死鸟 - 待确认
-- [ ] 红豆 - 王菲
+- [x] 红豆 - 王菲 · [MP3](music/%E7%BA%A2%E8%B1%86%20-%20%E7%8E%8B%E8%8F%B2.mp3)
+  - 来源与署名：王菲演唱，林夕作词，柳重言作曲，Alex San 编曲，Susie Au 执导。[王菲官方 MV](https://www.youtube.com/watch?v=5wmfXve11rM)以知识共享署名许可发布。[维基共享资源文件](https://commons.wikimedia.org/wiki/File:%E7%8E%8B%E8%8F%B2-%E7%B4%85%E8%B1%86_480p.webm)标明 [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)。从该文件提取音轨并转为 MP3。
 - [ ] 不回头 - LSGCsikoriot
 - [ ] 版图 - Asen
 - [ ] 台北一夜 - 待确认
