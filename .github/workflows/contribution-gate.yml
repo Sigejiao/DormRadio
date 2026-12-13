@@ -5,7 +5,7 @@ on:
     branches: [main]
 permissions:
   contents: write
-  pull-requests: read
+  pull-requests: write
 concurrency:
   group: dormradio-checklist
   cancel-in-progress: false
@@ -19,8 +19,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           python3 - <<'PY'
-          import os, json, urllib.request, re, base64
-          from urllib.parse import quote
+          import os, json, urllib.request
           event = json.load(open(os.environ['GITHUB_EVENT_PATH']))
           repo = os.environ['GITHUB_REPOSITORY']
           root = 'https://api.github.com/repos/' + repo
@@ -44,7 +43,7 @@ jobs:
           files = api('/pulls/' + str(number) + '/files?per_page=100')
           if pr['changed_files'] != 1 or len(files) != 1 or files[0]['filename'] != 'CHECKLIST.md' or files[0]['status'] != 'modified' or files[0].get('previous_filename'):
               raise SystemExit('Manual review required: only checkbox updates qualify')
-          # Compare the actual immutable blobs from the pull request diff.
+          # Validate the reported diff; reject incomplete patches.
           patch = files[0].get('patch', '')
           changes = [x for x in patch.splitlines() if x.startswith(('+','-')) and not x.startswith(('+++','---'))]
           if not changes:
