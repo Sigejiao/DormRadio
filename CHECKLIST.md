@@ -186,13 +186,12 @@
 - [ ] 黄河钢琴协奏曲 - 国家大剧院版
   - 音源 · [歌曲宝（试听与下载页）](https://www.gequbao.com/music/3297861)、[Apple Music（试听）](https://classical.music.apple.com/cn/recording/xian-xinghai-1905-pp1-731993976)。小站标为国家大剧院管弦乐团；1970 年首演片段为另一版本。
 - [ ] Travelers' Encore - Andrew Prahlow
-  - 音源 · [HiFiTi（论坛帖）](https://www.hifiti.com/thread-38950.htm)、[Bandcamp（购买下载）](https://andrewprahlow.bandcamp.com/track/travelers-encore)。作者 Bandcamp 提供购买，标注 All rights reserved。
+  - 音源 · [HiFiTi（论坛帖）](https://www.hifiti.com/thread-38950.htm)
 - [ ] Felicity - Isaac Shepard
-  - 音源 · [Bandcamp（购买下载）](https://isaacshepard.bandcamp.com/track/felicity)、[Everyone Piano（试听）](https://www.everyonepiano.cn/Mp3-9495-Felicity-Isaac-Shepard.html)。作者 Bandcamp 提供购买，标注 All rights reserved。
+  - 音源 · [Everyone Piano（试听）](https://www.everyonepiano.cn/Mp3-9495-Felicity-Isaac-Shepard.html)
 - [ ] 氤氲之森 - CMJ
   - 音源 · [NhacCuaTui（试听）](https://www.nhaccuatui.com/playlist/CF8BdYTI29GW)、[NhacCuaTui（试听）](https://www.nhaccuatui.com/song/wr4FSHJDe0rv)。CMJ 发行版，第三方音频文件尚未实测。
 - [ ] Rush E - Sheet Music Boss
-  - 音源 · [sheetmusicboss.gumroad.com（购买下载）](https://sheetmusicboss.gumroad.com/l/JZTwm/)、[sheetmusicboss.com（制作方说明）](https://sheetmusicboss.com/2021/07/27/rush-e-sheet-music/)。作者销售的 Playable Version 含 MP3。
 
 ## 中文歌剧
 
