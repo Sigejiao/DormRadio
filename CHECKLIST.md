@@ -9,7 +9,7 @@
 
 - [x] 夜曲 - 周杰伦
 - [x] 关键词 - 林俊杰
-- [ ] 淘汰 - 陈奕迅
+- [x] 淘汰 - 陈奕迅
   - 音源 · [HiFiTi（论坛帖）](https://hifiti.cc/thread-146665.htm)、[91FLAC（试听与下载页）](https://www.91flac.com/song/1313988)
 - [x] 夜蝶 - SNH48
 - [ ] 我用什么把你留住 - 福禄寿FloruitShow
@@ -24,26 +24,26 @@
   - 音源 · [hifiei.com（资源页）](https://www.hifiei.com/thread-892.htm)、[粉象牙（资源页）](https://www.shierjie.top/archives/3897)
 - [ ] 棠棣赋 - 待确认
   - 音源 · [wusunku.com（资源页）](https://www.wusunku.com/music/15264.html)、[lovemusic520.com（资源页）](https://www.lovemusic520.com/detail/2611/49rjp8.html)。五月天阿信版为候选。
-- [ ] 醉赤壁 - 林俊杰
+- [x] 醉赤壁 - 林俊杰
   - 音源 · [放屁音乐（试听与下载页）](https://www.fangpiw.com/music/11568838)、[hifiini.com（论坛帖）](https://www.hifiini.com/thread-245.htm)
 - [x] 不死之身 - 林俊杰 · [MP3](music/%E4%B8%8D%E6%AD%BB%E4%B9%8B%E8%BA%AB%20-%20%E6%9E%97%E4%BF%8A%E6%9D%B0.mp3)
   - 音源 · [IsFlac（试听与下载页）](https://www.isflac.com/songs/101018)、[歌曲宝（试听与下载页）](https://www.gequbao.com/music/8962224)
 - [ ] 鹿 - 待确认
   - 音源 · [歌曲宝（试听与下载页）](https://www.gequbao.com/music/204191)、[歌曲宝（试听与下载页）](https://www.gequbao.com/music/39714)。告五人《鹿》与尚雯婕《鹿 Be Free》均需比对。
-- [ ] 我的未来式 - 郭采洁
+- [x] 我的未来式 - 郭采洁
   - 音源 · [歌曲宝（试听与下载页）](https://www.gequbao.com/music/298164)、[放屁音乐（试听与下载页）](https://www.fangpiw.com/music/32724)
-- [ ] 茶花开了该回家了 - 待确认
+- [x] 茶花开了该回家了 - 待确认
   - 音源 · [IN 音乐网（实测 MP3，3:00，2.8 MiB）](https://inmp3.com/song/549185137)、[OpenFlac（资源页）](https://www.openflac.com/songs/553433850)。王睿卓、加木版。
-- [ ] 加油 - 林俊杰
+- [x] 加油 - 林俊杰
   - 已有现场版 · [MP3](music/%E5%8A%A0%E6%B2%B9%EF%BC%88%E7%8E%B0%E5%9C%BA%E7%89%88%EF%BC%89%20-%20%E6%9E%97%E4%BF%8A%E6%9D%B0.mp3)
   - 音源 · [歌曲宝（试听与下载页）](https://www.gequbao.com/music/433373)
 - [x] 当你 - 林俊杰 · [MP3](music/%E5%BD%93%E4%BD%A0%20-%20%E6%9E%97%E4%BF%8A%E6%9D%B0.mp3)
   - 音源 · [下歌吧（资源页）](https://www.xiagebao.com/music/26749)
-- [ ] 转动 - 林俊杰
+- [x] 转动 - 林俊杰
   - 音源 · [HiFiTi（论坛帖）](https://www.hifiti.com/thread-61895.htm)、[熊猫无损（资源页）](https://xmwav8.com/music/Xb39e5KoFstujJmGyA1AygA)
-- [ ] 背对背拥抱 - 林俊杰
+- [x] 背对背拥抱 - 林俊杰
   - 音源 · [91FLAC（试听与下载页）](https://www.91flac.com/song/648231)、[悦听音乐（试听与下载页）](https://www.yueting.net/song/635053.html)
-- [ ] 演员 - 薛之谦
+- [x] 演员 - 薛之谦
   - 音源 · [HiFiTi（论坛帖）](https://hifiti.cc/thread-2288.htm)、[91FLAC（试听与下载页）](https://www.91flac.com/song/107693526)
 - [ ] 唯一 - 待确认
   - 音源 · [musicju.com（资源页）](https://www.musicju.com/archives/4556)、[粉象牙（资源页）](https://www.shierjie.top/archives/1183)。邓紫棋与告五人两个版本。
@@ -57,19 +57,19 @@
   - 音源 · [歌曲宝（试听与下载页）](https://www.gequbao.com/music/18184)、[HiFi听吧（论坛帖）](https://www.bbedm.com/index.php/topic/4006.html)
 - [ ] DUMDi DUMDi（中文版）- (G)I-DLE
   - 音源 · [观影网盘索引（网盘索引）](https://ggying.com/res/xJ2Fgl5HItfcxf9EoxWaTg)、[myfreemp33333.com（资源页）](https://myfreemp33333.com/music/XopEyJdErqc18FEN4u7pVjA)。两处均标为中文版。
-- [ ] 无名的人 - 毛不易
+- [x] 无名的人 - 毛不易
   - 音源 · [91FLAC（试听与下载页）](https://www.91flac.com/song/336582682)、[下歌吧（资源页）](https://www.xiagebao.com/music/6223)
 - [ ] 麒麟 - 早安
   - 音源 · [粉象牙（资源页）](https://www.shierjie.top/archives/4076)、[歌曲宝（试听与下载页）](https://www.gequbao.com/music/121725)
-- [ ] 红色高跟鞋 - 蔡健雅
+- [x] 红色高跟鞋 - 蔡健雅
   - 音源 · [HiFi听吧（论坛帖）](https://bbedm.com/topic/220.html)、[粉象牙（资源页）](https://www.shierjie.top/archives/724)。论坛条目为 MP3 和 FLAC，另页标为 FLAC。
 - [ ] 相爱 - 脆莓乐队
   - 音源 · [歌曲宝（试听与下载页）](https://www.gequbao.com/music/157212)、[熊猫无损（资源页）](https://xmwavw.com/music/XXEQdjYMkHfPnW7DbJzbEHw)
-- [ ] 平凡之路 - 朴树
+- [x] 平凡之路 - 朴树
   - 音源 · [IsFlac（试听与下载页）](https://www.isflac.com/songs/211668025)、[歌曲宝（试听与下载页）](https://www.gequbao.com/music/917328)
 - [ ] 生如夏花 - 朴树
   - 音源 · [歌曲宝（试听与下载页）](https://www.gequbao.com/music/8563518)、[HiFiTi（论坛帖）](https://hifiti.cc/thread-521.htm)
-- [ ] 其实 - 薛之谦
+- [x] 其实 - 薛之谦
   - 音源 · [91FLAC（试听与下载页）](https://www.91flac.com/song/104775877)、[HiFiTi（论坛帖）](https://hifiti.com/thread-193311.htm)
 - [ ] 我不难过 - 孙燕姿
   - 音源 · [HiFi听吧（论坛帖）](https://www.bbedm.com/topic/183.html)、[IsFlac（试听与下载页）](https://www.isflac.com/songs/8136)
@@ -87,16 +87,16 @@
   - 音源 · [91FLAC（试听与下载页）](https://www.91flac.com/song/214920523)、[歌曲宝（试听与下载页）](https://www.gequbao.com/music/7005)
 - [ ] 醉千年 - 李袁杰、李俊佑
   - 音源 · [歌曲宝（试听与下载页）](https://www.gequbao.com/music/14080)、[观影网盘索引（网盘索引）](https://gyingc.com/res/j4DUPfWRnTWxzDeWYETlfg)
-- [ ] 金玉良缘 - 李琦
+- [x] 金玉良缘 - 李琦
   - 音源 · [91FLAC（试听与下载页）](https://www.91flac.com/song/5463754)、[歌曲单（资源页）](https://gequdan.com/thread-10866.htm)
-- [ ] 爱情讯息 - 郭静
+- [x] 爱情讯息 - 郭静
   - 音源 · [IN 音乐网（实测 MP3，4:41，4.3 MiB）](https://inmp3.com/song/384997)、[flmp3.com（资源页）](https://www.flmp3.com/song/63897.html)
 - [ ] 幸福拉萨 - 待确认
   - 版本线索 · 北方乐人版为候选。
 - [x] 雨爱 - 杨丞琳
 - [ ] 泪桥 - 伍佰
   - 音源 · [panbaidu.app（网盘索引）](https://www.panbaidu.app/res/X3TzrLCTRdk7Tdjs3xBi1A)。网盘标注 WAV。
-- [ ] 稻香 - 周杰伦
+- [x] 稻香 - 周杰伦
   - 音源 · [91FLAC（试听与下载页）](https://www.91flac.com/song/449205)、[hifiei.com（资源页）](https://www.hifiei.com/thread-67.htm)
 - [ ] 你从未离开 - 白挺
   - 音源 · [歌曲宝（试听与下载页）](https://www.gequbao.com/music/404079)、[8ziyuan.com（论坛网盘帖）](https://www.8ziyuan.com/thread-86226-1-1.html)。白挺发行名为《你从未离去》。
@@ -106,11 +106,11 @@
   - 音源 · [HiFiTi（论坛帖）](https://www.hifiti.com/thread-34690.htm)、[放屁音乐（试听与下载页）](https://www.fangpiw.com/music/16247266)。多个合唱录音待选。
 - [ ] 蒲公英 - 心华
   - 版本线索 · 卦者灵风制作的心华版。
-- [ ] 在你的身边 - 盛哲
+- [x] 在你的身边 - 盛哲
   - 音源 · [wusunk.com（资源页）](https://wusunk.com/38865.html)、[HiFiTi（论坛帖）](https://hifiti.com/thread-37899.htm?sort=desc)
 - [ ] 晚 - 柠安
   - 音源 · [Audio.com（音频文件下载）](https://audio.com/lingchen/audio/ningan-wan)、[HiFiNi（资源页）](https://hifinie.com/music/X9FQ20Geom06bfzRZpmVz0A)。Audio.com 显示上传者为「凌晨」。
-- [ ] 冬天的秘密 - 周传雄
+- [x] 冬天的秘密 - 周传雄
   - 音源 · [musicju.com（资源页）](https://www.musicju.com/archives/841)、[粉象牙（资源页）](https://www.shierjie.top/archives/4093)
 - [ ] 不死鸟 - 待确认
   - 音源 · [HiFiTi（论坛帖）](https://www.hifiti.com/thread-191195.htm)、[歌曲宝（试听与下载页）](https://www.gequbao.com/music/8552065)。霍尊版和 TOP 登陆少年相关版为候选。
@@ -134,11 +134,11 @@
   - 音源 · [放屁音乐（试听与下载页）](https://www.fangpiw.com/music/11562887)、[歌曲宝（试听与下载页）](https://www.gequbao.com/music/16462)
 - [ ] 最好的安排 - 曲婉婷
   - 音源 · [91FLAC（试听与下载页）](https://www.91flac.com/song/437401682)。该页的艺人字段标为 Andree Son，版本待核对。
-- [ ] Always Online - 林俊杰
+- [x] Always Online - 林俊杰
   - 音源 · [hifiini.com（论坛帖）](https://www.hifiini.com/thread-234.htm)、[歌曲宝（试听与下载页）](https://www.gequbao.com/music/5483)
-- [ ] 心墙 - 郭静
+- [x] 心墙 - 郭静
   - 音源 · [歌曲宝（试听与下载页）](https://www.gequbao.com/music/6938)、[粉象牙（资源页）](https://www.shierjie.top/archives/3917)
-- [ ] 逆战 - 张杰
+- [x] 逆战 - 张杰
   - 音源 · [IN 音乐网（实测 MP3，3:50，3.5 MiB）](https://inmp3.com/song/145913452)、[歌曲宝（试听与下载页）](https://www.gequbao.com/music/24549)
 - [ ] 阿房宫赋 - 待确认
   - 音源 · [歌曲宝（试听与下载页）](https://www.gequbao.com/music/667965)、[歌曲宝（试听与下载页）](https://www.gequbao.com/music/667966)。奇然、沈谧仁的 Demo 和执素兮版为候选。
@@ -164,9 +164,9 @@
 
 ## 粤语歌曲
 
-- [ ] 葡萄成熟时 - 陈奕迅
+- [x] 葡萄成熟时 - 陈奕迅
   - 音源 · [歌曲单（资源页）](https://www.gequdan.com/thread-44.htm)、[HiFiTi（论坛帖）](https://www.hifiti.com/thread-44.htm)
-- [ ] 富士山下 - 陈奕迅
+- [x] 富士山下 - 陈奕迅
   - 音源 · [粉象牙（资源页）](https://www.shierjie.top/archives/745)、[IsFlac（试听与下载页）](https://www.isflac.com/songs/1249550)
 
 ## 动画及儿童歌曲
@@ -184,11 +184,11 @@
   - 音源 · [歌曲宝（试听与下载页）](https://www.gequbao.com/music/225432)、[HiFiTi（论坛帖）](https://www.hifiti.cc/thread-146849.htm)
 - [ ] 黄河钢琴协奏曲 - 国家大剧院版
   - 音源 · [歌曲宝（试听与下载页）](https://www.gequbao.com/music/3297861)。小站标为国家大剧院管弦乐团；1970 年首演片段为另一版本。
-- [ ] Travelers' Encore - Andrew Prahlow
+- [x] Travelers' Encore - Andrew Prahlow
   - 音源 · [HiFiTi（论坛帖）](https://www.hifiti.com/thread-38950.htm)
 - [ ] Felicity - Isaac Shepard
 - [ ] 氤氲之森 - CMJ
-- [ ] Rush E - Sheet Music Boss
+- [x] Rush E - Sheet Music Boss
 
 ## 中文歌剧
 
