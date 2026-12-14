@@ -75,14 +75,14 @@
   - 音源 · [HiFi听吧（论坛帖）](https://www.bbedm.com/topic/183.html)、[IsFlac（试听与下载页）](https://www.isflac.com/songs/8136)
 - [ ] 伏笔 - 薛之谦
 - [ ] 旷古回响 - 忘川风华录
-  - 音源 · [歌曲宝（试听与下载页）](https://www.gequbao.com/music/35187)、[放屁音乐（试听与下载页）](https://www.fangpiw.com/music/11895188)
+  - 音源 · [放屁音乐（试听与下载页）](https://www.fangpiw.com/music/11895188)
 - [ ] 乐鸣东方 - 洛天依
   - 音源 · [HiFiTi（论坛帖）](https://www.hifiti.com/thread-140219.htm)、[hifiini.com（论坛帖）](https://www.hifiini.com/thread-6246.htm)
 - [x] 夜莺 - 心华、莫米兔
 - [ ] 小尘埃 - 待确认
   - 音源 · [放屁音乐（试听与下载页）](https://www.fangpiw.com/music/12028349)。陈绮贞版为候选。
 - [ ] 孤勇者 - 陈奕迅
-  - 音源 · [粉象牙（资源页）](https://www.shierjie.top/archives/3884)、[歌曲宝（试听与下载页）](https://www.gequbao.com/music/6420)
+  - 音源 · [歌曲宝（试听与下载页）](https://www.gequbao.com/music/6420)
 - [ ] 溯 - CORSAK胡梦周、马吟吟
   - 音源 · [91FLAC（试听与下载页）](https://www.91flac.com/song/214920523)、[歌曲宝（试听与下载页）](https://www.gequbao.com/music/7005)
 - [ ] 醉千年 - 李袁杰、李俊佑
@@ -147,7 +147,6 @@
 - [ ] 苦行东南山 - 待确认
   - 版本线索 · 亦作《东南苦行山》，演唱版本待确认。
 - [ ] 自由的你 - 邓紫棋
-  - 音源 · [HiFi听吧（论坛帖）](https://bbedm.com/index.php/topic/15.html)。论坛提供「试听版」的 FLAC 和 MP3 网盘入口。
 - [ ] 相别 - the 1999
   - 音源 · [歌曲宝（试听与下载页）](https://www.gequbao.com/music/16448429)、[歌曲海（资源页）](https://www.gequhai.com/play/961818)
 - [ ] 明天会更好 - 群星
@@ -172,7 +171,6 @@
 ## 动画及儿童歌曲
 
 - [ ] 巴啦啦小魔仙 - 动画主题曲
-  - 音源 · [下歌吧（资源页）](https://musicy444.com/music/X2VNXZcN1tePgJKMjTLI01Q)。大小 ANN 的原始主题曲候选。
 - [ ] 超级棒棒糖 - 猪猪侠
   - 音源 · [观影网盘索引（网盘索引）](https://gyingc.com/res/j0VHSGfOHkoo6QbvkriiJg)。猪猪侠片尾曲的网盘候选。
 - [ ] 熊出没片头曲 - 待确认具体版本
