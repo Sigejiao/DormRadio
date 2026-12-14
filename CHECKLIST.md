@@ -24,6 +24,8 @@
   - 音源 · [IN 音乐网（实测 MP3，4:41，4.3 MiB）](https://inmp3.com/song/384997)、[flmp3.com（资源页）](https://www.flmp3.com/song/63897.html)
 - [x] 爱止痛 - 待确认 【版本待确认】
   - 音源 · [歌曲宝（试听与下载页）](https://www.gequbao.com/music/310531)、[歌曲宝（试听与下载页）](https://www.gequbao.com/music/310533)。JinJiBeWater 隼相关的两种署名待选。
+- [x] Always Online - 林俊杰 【建议保留】
+  - 音源 · [hifiini.com（论坛帖）](https://www.hifiini.com/thread-234.htm)、[歌曲宝（试听与下载页）](https://www.gequbao.com/music/5483)
 - [x] 版图 - Asen
   - 版本线索 · 付思遥与艾志恒 Asen 合作录音。
 - [x] 背对背拥抱 - 林俊杰 【建议保留】
@@ -53,6 +55,7 @@
   - 音源 · [91FLAC（试听与下载页）](https://www.91flac.com/song/449205)、[hifiei.com（资源页）](https://www.hifiei.com/thread-67.htm)
 - [x] 冬天的秘密 - 周传雄
   - 音源 · [musicju.com（资源页）](https://www.musicju.com/archives/841)、[粉象牙（资源页）](https://www.shierjie.top/archives/4093)
+- [x] DUMDi DUMDi（中文版）- (G)I-DLE
 - [x] 伏笔 - 薛之谦 【建议保留】
 - [x] 公主披风 - SNH48
   - 音源 · [歌曲宝（试听与下载页）](https://www.gequbao.com/music/17573694)
@@ -92,12 +95,12 @@
 - [x] 蒲公英 - 心华
   - 版本线索 · 卦者灵风制作的心华版。
 - [x] 蒲公英的脚印 - GNZ48 / SNH48
-- [x] 其实 - 薛之谦 【建议保留】
-  - 音源 · [91FLAC（试听与下载页）](https://www.91flac.com/song/104775877)、[HiFiTi（论坛帖）](https://hifiti.com/thread-193311.htm)
-- [x] 麒麟 - 早安
-  - 音源 · [粉象牙（资源页）](https://www.shierjie.top/archives/4076)、[歌曲宝（试听与下载页）](https://www.gequbao.com/music/121725)
 - [x] 起风了 - 买辣椒也用券
   - 音源 · [歌曲宝（试听与下载页）](https://www.gequbao.com/music/8476214)、[歌曲宝（试听与下载页）](https://www.gequbao.com/music/503113)
+- [x] 麒麟 - 早安
+  - 音源 · [粉象牙（资源页）](https://www.shierjie.top/archives/4076)、[歌曲宝（试听与下载页）](https://www.gequbao.com/music/121725)
+- [x] 其实 - 薛之谦 【建议保留】
+  - 音源 · [91FLAC（试听与下载页）](https://www.91flac.com/song/104775877)、[HiFiTi（论坛帖）](https://hifiti.com/thread-193311.htm)
 - [x] 让风告诉你 - 花玲、喵☆酱、宴宁、kinsen
   - 音源 · [歌曲宝（试听与下载页）](https://www.gequbao.com/music/115022)、[悦听音乐（试听与下载页）](https://www.yueting.net/song/356442.html)
 - [x] 让我们荡起双桨 - 待确认版本 【版本待确认】
@@ -160,14 +163,11 @@
 - [x] 转动 - 林俊杰 【建议保留】
   - 音源 · [HiFiTi（论坛帖）](https://www.hifiti.com/thread-61895.htm)、[熊猫无损（资源页）](https://xmwav8.com/music/Xb39e5KoFstujJmGyA1AygA)
 - [ ] 自由的你 - 邓紫棋 【建议保留】
-- [x] 最好的安排 - 曲婉婷 【版本待确认】
-  - 音源 · [91FLAC（试听与下载页）](https://www.91flac.com/song/437401682)。该页的艺人字段标为 Andree Son，版本待核对。
 - [x] 醉赤壁 - 林俊杰 【建议保留】
   - 音源 · [放屁音乐（试听与下载页）](https://www.fangpiw.com/music/11568838)、[hifiini.com（论坛帖）](https://www.hifiini.com/thread-245.htm)
+- [x] 最好的安排 - 曲婉婷 【版本待确认】
+  - 音源 · [91FLAC（试听与下载页）](https://www.91flac.com/song/437401682)。该页的艺人字段标为 Andree Son，版本待核对。
 - [ ] 醉千年 - 李袁杰、李俊佑
-- [x] Always Online - 林俊杰 【建议保留】
-  - 音源 · [hifiini.com（论坛帖）](https://www.hifiini.com/thread-234.htm)、[歌曲宝（试听与下载页）](https://www.gequbao.com/music/5483)
-- [x] DUMDi DUMDi（中文版）- (G)I-DLE
 ## 粤语歌曲
 
 - [x] 富士山下 - 陈奕迅 【建议保留】
@@ -185,15 +185,15 @@
 
 ## 纯音乐及古典音乐
 
+- [x] Felicity - Isaac Shepard 【建议保留】
 - [x] 钢铁洪流进行曲 - 李旭昊 【建议保留】
 - [x] 黄河钢琴协奏曲 - 国家大剧院版 【建议保留】
   - 音源 · [歌曲宝（试听与下载页）](https://www.gequbao.com/music/3297861)。小站标为国家大剧院管弦乐团；1970 年首演片段为另一版本。
-- [x] 氤氲之森 - CMJ 【建议保留】
-- [x] Felicity - Isaac Shepard 【建议保留】
 - [x] Rush E - Sheet Music Boss 【建议保留】
 
 - [x] Travelers' Encore - Andrew Prahlow 【建议保留】
   - 音源 · [HiFiTi（论坛帖）](https://www.hifiti.com/thread-38950.htm)
+- [x] 氤氲之森 - CMJ 【建议保留】
 ## 中文歌剧
 
 - [x] 我在等待这一刻 - 石倚洁（歌剧《八一起义》）
@@ -201,9 +201,9 @@
 
 ## 曲目及语种待确认
 
-- [x] 99℃溺亡 - 心华、言和、乐正绫(?)
 - [x] 1376 - 待确认 【版本待确认】
   - 版本线索 · ANU《1376》和理塘丁真《1376 心想事成》为两个候选。
+- [x] 99℃溺亡 - 心华、言和、乐正绫(?)
 - [ ] Be Free - 待确认 【版本待确认】
   - 音源 · [歌曲宝（试听与下载页）](https://www.gequbao.com/music/39714)。尚雯婕《鹿 Be Free》为一个候选，可能与清单《鹿》重复。
 
