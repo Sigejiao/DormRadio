@@ -46,17 +46,16 @@
 - [x] 演员 - 薛之谦
   - 音源 · [HiFiTi（论坛帖）](https://hifiti.cc/thread-2288.htm)、[91FLAC（试听与下载页）](https://www.91flac.com/song/107693526)
 - [ ] 唯一 - 待确认
-  - 音源 · [musicju.com（资源页）](https://www.musicju.com/archives/4556)、[粉象牙（资源页）](https://www.shierjie.top/archives/1183)。邓紫棋与告五人两个版本。
+  - 版本线索 · 邓紫棋与告五人两个版本。
 - [ ] 想要的爱 - 待确认
-  - 音源 · [下歌吧（资源页）](https://musicy444.com/music/XXAce6o32fMB2rmOjyEUXaA)。汪苏泷版为候选。
+  - 版本线索 · 汪苏泷版为候选。
 - [ ] 人鱼 - 待确认
-  - 音源 · [歌曲宝（试听与下载页）](https://www.gequbao.com/music/508093)、[熊猫无损（资源页）](https://xmwav8.com/music/XTrSeWDD9itwQgOd3lknBMw)。SNH48 与邱锋泽版为候选。
+  - 版本线索 · SNH48 与邱锋泽版为候选。
 - [ ] 锁 - 待确认
   - 音源 · [shiyinren.net（资源页）](https://www.shiyinren.net/song/1346355.html)、[shiyinren.net（资源页）](https://www.shiyinren.net/song/1346354.html)。海来阿木与阿如那的现场版候选。
 - [ ] 天上掉下个林妹妹 - 黄诗扶（绝对演绎）
   - 音源 · [歌曲宝（试听与下载页）](https://www.gequbao.com/music/18184)、[HiFi听吧（论坛帖）](https://www.bbedm.com/index.php/topic/4006.html)
 - [ ] DUMDi DUMDi（中文版）- (G)I-DLE
-  - 音源 · [观影网盘索引（网盘索引）](https://ggying.com/res/xJ2Fgl5HItfcxf9EoxWaTg)、[myfreemp33333.com（资源页）](https://myfreemp33333.com/music/XopEyJdErqc18FEN4u7pVjA)。两处均标为中文版。
 - [x] 无名的人 - 毛不易
   - 音源 · [91FLAC（试听与下载页）](https://www.91flac.com/song/336582682)、[下歌吧（资源页）](https://www.xiagebao.com/music/6223)
 - [ ] 麒麟 - 早安
@@ -64,7 +63,6 @@
 - [x] 红色高跟鞋 - 蔡健雅
   - 音源 · [HiFi听吧（论坛帖）](https://bbedm.com/topic/220.html)、[粉象牙（资源页）](https://www.shierjie.top/archives/724)。论坛条目为 MP3 和 FLAC，另页标为 FLAC。
 - [ ] 相爱 - 脆莓乐队
-  - 音源 · [歌曲宝（试听与下载页）](https://www.gequbao.com/music/157212)、[熊猫无损（资源页）](https://xmwavw.com/music/XXEQdjYMkHfPnW7DbJzbEHw)
 - [x] 平凡之路 - 朴树
   - 音源 · [IsFlac（试听与下载页）](https://www.isflac.com/songs/211668025)、[歌曲宝（试听与下载页）](https://www.gequbao.com/music/917328)
 - [ ] 生如夏花 - 朴树
@@ -86,7 +84,6 @@
 - [ ] 溯 - CORSAK胡梦周、马吟吟
   - 音源 · [91FLAC（试听与下载页）](https://www.91flac.com/song/214920523)、[歌曲宝（试听与下载页）](https://www.gequbao.com/music/7005)
 - [ ] 醉千年 - 李袁杰、李俊佑
-  - 音源 · [歌曲宝（试听与下载页）](https://www.gequbao.com/music/14080)、[观影网盘索引（网盘索引）](https://gyingc.com/res/j4DUPfWRnTWxzDeWYETlfg)
 - [x] 金玉良缘 - 李琦
   - 音源 · [91FLAC（试听与下载页）](https://www.91flac.com/song/5463754)、[歌曲单（资源页）](https://gequdan.com/thread-10866.htm)
 - [x] 爱情讯息 - 郭静
@@ -95,11 +92,10 @@
   - 版本线索 · 北方乐人版为候选。
 - [x] 雨爱 - 杨丞琳
 - [ ] 泪桥 - 伍佰
-  - 音源 · [panbaidu.app（网盘索引）](https://www.panbaidu.app/res/X3TzrLCTRdk7Tdjs3xBi1A)。网盘标注 WAV。
 - [x] 稻香 - 周杰伦
   - 音源 · [91FLAC（试听与下载页）](https://www.91flac.com/song/449205)、[hifiei.com（资源页）](https://www.hifiei.com/thread-67.htm)
 - [ ] 你从未离开 - 白挺
-  - 音源 · [歌曲宝（试听与下载页）](https://www.gequbao.com/music/404079)、[8ziyuan.com（论坛网盘帖）](https://www.8ziyuan.com/thread-86226-1-1.html)。白挺发行名为《你从未离去》。
+  - 版本线索 · 白挺发行名为《你从未离去》。
 - [ ] 终会再次与你同行 - 待确认
   - 音源 · [歌曲宝（试听与下载页）](https://www.gequbao.com/music/5409747)、[歌曲宝（试听与下载页）](https://www.gequbao.com/music/16174840)。白挺《终会与你同行》为片尾曲候选。
 - [ ] 让我们荡起双桨 - 待确认版本
@@ -109,17 +105,17 @@
 - [x] 在你的身边 - 盛哲
   - 音源 · [wusunk.com（资源页）](https://wusunk.com/38865.html)、[HiFiTi（论坛帖）](https://hifiti.com/thread-37899.htm?sort=desc)
 - [ ] 晚 - 柠安
-  - 音源 · [Audio.com（音频文件下载）](https://audio.com/lingchen/audio/ningan-wan)、[HiFiNi（资源页）](https://hifinie.com/music/X9FQ20Geom06bfzRZpmVz0A)。Audio.com 显示上传者为「凌晨」。
+  - 版本线索 · Audio.com 显示上传者为「凌晨」。
 - [x] 冬天的秘密 - 周传雄
   - 音源 · [musicju.com（资源页）](https://www.musicju.com/archives/841)、[粉象牙（资源页）](https://www.shierjie.top/archives/4093)
 - [ ] 不死鸟 - 待确认
-  - 音源 · [HiFiTi（论坛帖）](https://www.hifiti.com/thread-191195.htm)、[歌曲宝（试听与下载页）](https://www.gequbao.com/music/8552065)。霍尊版和 TOP 登陆少年相关版为候选。
+  - 版本线索 · 霍尊版和 TOP 登陆少年相关版为候选。
 - [x] 红豆 - 王菲 · [MP3](music/%E7%BA%A2%E8%B1%86%20-%20%E7%8E%8B%E8%8F%B2.mp3)
   - 来源与署名：王菲演唱，林夕作词，柳重言作曲，Alex San 编曲，Susie Au 执导。[王菲官方 MV](https://www.youtube.com/watch?v=5wmfXve11rM)以知识共享署名许可发布。[维基共享资源文件](https://commons.wikimedia.org/wiki/File:%E7%8E%8B%E8%8F%B2-%E7%B4%85%E8%B1%86_480p.webm)标明 [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)。从该文件提取音轨并转为 MP3。
 - [ ] 不回头 - LSGCsikoriot
   - 音源 · [hifitb.com（论坛帖）](https://www.hifitb.com/topic/1673.html)
 - [ ] 版图 - Asen
-  - 音源 · [gggmusic.com（论坛帖）](https://www.gggmusic.com/thread-8106.htm)。付思遥与艾志恒 Asen 合作录音。
+  - 版本线索 · 付思遥与艾志恒 Asen 合作录音。
 - [ ] 台北一夜 - 待确认
   - 音源 · [悦听音乐（试听与下载页）](https://www.yueting.net/song/1119154.html)。Vansdaddy、华云龙 KLE 的 Explicit 版为候选。
 - [ ] 见龙卸甲 - 待确认
@@ -159,7 +155,7 @@
 - [ ] 别问很可怕 - J.Sheon
   - 音源 · [IsFlac（试听与下载页）](https://www.isflac.com/songs/202154017)、[歌曲宝（试听与下载页）](https://www.gequbao.com/music/10600)
 - [ ] 敞开心扉 - 待确认
-  - 音源 · [myfreemp33333.com（资源页）](https://myfreemp33333.com/music/XfFUIilvOjmRHT3mRj65E7g)。同名与译名候选，需确认歌手与语种。
+  - 版本线索 · 同名与译名候选，需确认歌手与语种。
 
 ## 粤语歌曲
 
@@ -172,14 +168,13 @@
 
 - [ ] 巴啦啦小魔仙 - 动画主题曲
 - [ ] 超级棒棒糖 - 猪猪侠
-  - 音源 · [观影网盘索引（网盘索引）](https://gyingc.com/res/j0VHSGfOHkoo6QbvkriiJg)。猪猪侠片尾曲的网盘候选。
+  - 版本线索 · 猪猪侠片尾曲的网盘候选。
 - [ ] 熊出没片头曲 - 待确认具体版本
   - 音源 · [歌曲宝（试听与下载页）](https://www.gequbao.com/music/1823989)、[歌曲宝（试听与下载页）](https://www.gequbao.com/music/60777941)。先确认动画季数；第一项是翻唱。
 
 ## 纯音乐及古典音乐
 
 - [ ] 钢铁洪流进行曲 - 李旭昊
-  - 音源 · [歌曲宝（试听与下载页）](https://www.gequbao.com/music/225432)、[HiFiTi（论坛帖）](https://www.hifiti.cc/thread-146849.htm)
 - [ ] 黄河钢琴协奏曲 - 国家大剧院版
   - 音源 · [歌曲宝（试听与下载页）](https://www.gequbao.com/music/3297861)。小站标为国家大剧院管弦乐团；1970 年首演片段为另一版本。
 - [x] Travelers' Encore - Andrew Prahlow
@@ -197,8 +192,8 @@
 
 - [x] 99℃溺亡 - 心华、言和、乐正绫(?)
 - [ ] Marry - 待确认
-  - 音源 · [HiFi听吧（论坛帖）](https://bbedm.com/topic/1563.html)。Top Barry / INDEcompany 是一组候选，清单语种待定。
+  - 版本线索 · Top Barry / INDEcompany 是一组候选，清单语种待定。
 - [ ] 1376 - 待确认
-  - 音源 · [HiFiNi（资源页）](https://hifini8.com/music/XzRL2RYWwa4urioSna2d2KQ)、[歌曲宝（试听与下载页）](https://www.gequbao.com/music/476137)。ANU《1376》和理塘丁真《1376 心想事成》为两个候选。
+  - 版本线索 · ANU《1376》和理塘丁真《1376 心想事成》为两个候选。
 - [ ] Be Free - 待确认
   - 音源 · [歌曲宝（试听与下载页）](https://www.gequbao.com/music/39714)。尚雯婕《鹿 Be Free》为一个候选，可能与清单《鹿》重复。
