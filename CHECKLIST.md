@@ -55,7 +55,7 @@
   - 音源 · [shiyinren.net（资源页）](https://www.shiyinren.net/song/1346355.html)、[shiyinren.net（资源页）](https://www.shiyinren.net/song/1346354.html)。海来阿木与阿如那的现场版候选。
 - [x] 天上掉下个林妹妹 - 黄诗扶（绝对演绎）
   - 音源 · [歌曲宝（试听与下载页）](https://www.gequbao.com/music/18184)、[HiFi听吧（论坛帖）](https://www.bbedm.com/index.php/topic/4006.html)
-- [ ] DUMDi DUMDi（中文版）- (G)I-DLE
+- [x] DUMDi DUMDi（中文版）- (G)I-DLE
 - [x] 无名的人 - 毛不易
   - 音源 · [91FLAC（试听与下载页）](https://www.91flac.com/song/336582682)、[下歌吧（资源页）](https://www.xiagebao.com/music/6223)
 - [x] 麒麟 - 早安
