@@ -33,17 +33,17 @@
   - 音源 · [粉象牙（资源页）](https://www.shierjie.top/archives/7440)
 - [x] 我只在乎你 - 邓丽君 · [MP3](music/%E6%88%91%E5%8F%AA%E5%9C%A8%E4%B9%8E%E4%BD%A0%20-%20%E9%82%93%E4%B8%BD%E5%90%9B.mp3)
   - 音源 · [hifiei.com（资源页）](https://www.hifiei.com/thread-892.htm)、[粉象牙（资源页）](https://www.shierjie.top/archives/3897)
-- [x] 棠棣赋 - 待确认
+- [x] 棠棣赋 - 待确认 【版本待确认】
   - 音源 · [wusunku.com（资源页）](https://www.wusunku.com/music/15264.html)、[lovemusic520.com（资源页）](https://www.lovemusic520.com/detail/2611/49rjp8.html)。五月天阿信版为候选。
 - [x] 醉赤壁 - 林俊杰 【建议保留】
   - 音源 · [放屁音乐（试听与下载页）](https://www.fangpiw.com/music/11568838)、[hifiini.com（论坛帖）](https://www.hifiini.com/thread-245.htm)
 - [x] 不死之身 - 林俊杰 【建议保留】 · [MP3](music/%E4%B8%8D%E6%AD%BB%E4%B9%8B%E8%BA%AB%20-%20%E6%9E%97%E4%BF%8A%E6%9D%B0.mp3)
   - 音源 · [IsFlac（试听与下载页）](https://www.isflac.com/songs/101018)、[歌曲宝（试听与下载页）](https://www.gequbao.com/music/8962224)
-- [ ] 鹿 - 待确认
+- [ ] 鹿 - 待确认 【版本待确认】
   - 音源 · [歌曲宝（试听与下载页）](https://www.gequbao.com/music/204191)、[歌曲宝（试听与下载页）](https://www.gequbao.com/music/39714)。告五人《鹿》与尚雯婕《鹿 Be Free》均需比对。
 - [x] 我的未来式 - 郭采洁 【建议保留】
   - 音源 · [歌曲宝（试听与下载页）](https://www.gequbao.com/music/298164)、[放屁音乐（试听与下载页）](https://www.fangpiw.com/music/32724)
-- [x] 茶花开了该回家了 - 待确认
+- [x] 茶花开了该回家了 - 待确认 【版本待确认】
   - 音源 · [IN 音乐网（实测 MP3，3:00，2.8 MiB）](https://inmp3.com/song/549185137)、[OpenFlac（资源页）](https://www.openflac.com/songs/553433850)。王睿卓、加木版。
 - [x] 加油 - 林俊杰 【建议保留】
   - 已有现场版 · [MP3](music/%E5%8A%A0%E6%B2%B9%EF%BC%88%E7%8E%B0%E5%9C%BA%E7%89%88%EF%BC%89%20-%20%E6%9E%97%E4%BF%8A%E6%9D%B0.mp3)
@@ -60,7 +60,7 @@
   - 版本线索 · 邓紫棋与告五人两个版本。
 - [ ] 想要的爱 - 待确认 【版本待确认】
   - 版本线索 · 汪苏泷版为候选。
-- [x] 人鱼 - 待确认
+- [x] 人鱼 - 待确认 【版本待确认】
   - 版本线索 · SNH48 与邱锋泽版为候选。
 - [x] 锁 - 待确认 【版本待确认】
   - 音源 · [shiyinren.net（资源页）](https://www.shiyinren.net/song/1346355.html)、[shiyinren.net（资源页）](https://www.shiyinren.net/song/1346354.html)。海来阿木与阿如那的现场版候选。
@@ -88,7 +88,7 @@
 - [x] 乐鸣东方 - 洛天依
   - 音源 · [HiFiTi（论坛帖）](https://www.hifiti.com/thread-140219.htm)、[hifiini.com（论坛帖）](https://www.hifiini.com/thread-6246.htm)
 - [x] 夜莺 - 心华、莫米兔
-- [x] 小尘埃 - 待确认
+- [x] 小尘埃 - 待确认 【版本待确认】
   - 音源 · [放屁音乐（试听与下载页）](https://www.fangpiw.com/music/12028349)。陈绮贞版为候选。
 - [x] 孤勇者 - 陈奕迅 【建议保留】
   - 音源 · [歌曲宝（试听与下载页）](https://www.gequbao.com/music/6420)
@@ -99,7 +99,7 @@
   - 音源 · [91FLAC（试听与下载页）](https://www.91flac.com/song/5463754)、[歌曲单（资源页）](https://gequdan.com/thread-10866.htm)
 - [x] 爱情讯息 - 郭静
   - 音源 · [IN 音乐网（实测 MP3，4:41，4.3 MiB）](https://inmp3.com/song/384997)、[flmp3.com（资源页）](https://www.flmp3.com/song/63897.html)
-- [ ] 幸福拉萨 - 待确认
+- [ ] 幸福拉萨 - 待确认 【版本待确认】
   - 版本线索 · 北方乐人版为候选。
 - [x] 雨爱 - 杨丞琳
 - [x] 泪桥 - 伍佰
@@ -107,9 +107,9 @@
   - 音源 · [91FLAC（试听与下载页）](https://www.91flac.com/song/449205)、[hifiei.com（资源页）](https://www.hifiei.com/thread-67.htm)
 - [x] 你从未离开 - 白挺
   - 版本线索 · 白挺发行名为《你从未离去》。
-- [x] 终会再次与你同行 - 待确认
+- [x] 终会再次与你同行 - 待确认 【版本待确认】
   - 音源 · [歌曲宝（试听与下载页）](https://www.gequbao.com/music/5409747)、[歌曲宝（试听与下载页）](https://www.gequbao.com/music/16174840)。白挺《终会与你同行》为片尾曲候选。
-- [x] 让我们荡起双桨 - 待确认版本
+- [x] 让我们荡起双桨 - 待确认版本 【版本待确认】
   - 音源 · [HiFiTi（论坛帖）](https://www.hifiti.com/thread-34690.htm)、[放屁音乐（试听与下载页）](https://www.fangpiw.com/music/16247266)。多个合唱录音待选。
 - [x] 蒲公英 - 心华
   - 版本线索 · 卦者灵风制作的心华版。
@@ -127,13 +127,13 @@
   - 音源 · [hifitb.com（论坛帖）](https://www.hifitb.com/topic/1673.html)
 - [x] 版图 - Asen
   - 版本线索 · 付思遥与艾志恒 Asen 合作录音。
-- [ ] 台北一夜 - 待确认
+- [ ] 台北一夜 - 待确认 【版本待确认】
   - 音源 · [悦听音乐（试听与下载页）](https://www.yueting.net/song/1119154.html)。Vansdaddy、华云龙 KLE 的 Explicit 版为候选。
-- [ ] 见龙卸甲 - 待确认
+- [ ] 见龙卸甲 - 待确认 【版本待确认】
   - 音源 · [歌曲宝（试听与下载页）](https://www.gequbao.com/music/34939137)。此下载页对应 MULA SAKEE 版。
-- [ ] 我唉你 - 待确认
+- [ ] 我唉你 - 待确认 【版本待确认】
   - 版本线索 · aunt 版为候选。
-- [x] 爱止痛 - 待确认
+- [x] 爱止痛 - 待确认 【版本待确认】
   - 音源 · [歌曲宝（试听与下载页）](https://www.gequbao.com/music/310531)、[歌曲宝（试听与下载页）](https://www.gequbao.com/music/310533)。JinJiBeWater 隼相关的两种署名待选。
 - [x] 起风了 - 买辣椒也用券
   - 音源 · [歌曲宝（试听与下载页）](https://www.gequbao.com/music/8476214)、[歌曲宝（试听与下载页）](https://www.gequbao.com/music/503113)
@@ -147,11 +147,11 @@
   - 音源 · [歌曲宝（试听与下载页）](https://www.gequbao.com/music/6938)、[粉象牙（资源页）](https://www.shierjie.top/archives/3917)
 - [x] 逆战 - 张杰 【建议保留】
   - 音源 · [IN 音乐网（实测 MP3，3:50，3.5 MiB）](https://inmp3.com/song/145913452)、[歌曲宝（试听与下载页）](https://www.gequbao.com/music/24549)
-- [x] 阿房宫赋 - 待确认
+- [x] 阿房宫赋 - 待确认 【版本待确认】
   - 音源 · [歌曲宝（试听与下载页）](https://www.gequbao.com/music/667965)、[歌曲宝（试听与下载页）](https://www.gequbao.com/music/667966)。奇然、沈谧仁的 Demo 和执素兮版为候选。
 - [x] 辞九门回忆 - 冰幽、解忧草
   - 音源 · [歌曲宝（试听与下载页）](https://www.gequbao.com/music/934379)、[IsFlac（试听与下载页）](https://www.isflac.com/songs/204262959)
-- [x] 苦行东南山 - 待确认
+- [x] 苦行东南山 - 待确认 【版本待确认】
   - 版本线索 · 亦作《东南苦行山》，演唱版本待确认。
 - [ ] 自由的你 - 邓紫棋 【建议保留】
 - [x] 相别 - the 1999
@@ -165,7 +165,7 @@
   - 版本线索 · 可能指 SNH48 的《梦想的旗帜》。
 - [x] 别问很可怕 - J.Sheon
   - 音源 · [IsFlac（试听与下载页）](https://www.isflac.com/songs/202154017)、[歌曲宝（试听与下载页）](https://www.gequbao.com/music/10600)
-- [ ] 敞开心扉 - 待确认
+- [ ] 敞开心扉 - 待确认 【版本待确认】
   - 版本线索 · 同名与译名候选，需确认歌手与语种。
 
 ## 粤语歌曲
@@ -180,7 +180,7 @@
 - [x] 巴啦啦小魔仙 - 动画主题曲
 - [x] 超级棒棒糖 - 猪猪侠
   - 版本线索 · 猪猪侠片尾曲的网盘候选。
-- [x] 熊出没片头曲 - 待确认具体版本
+- [x] 熊出没片头曲 - 待确认具体版本 【版本待确认】
   - 音源 · [歌曲宝（试听与下载页）](https://www.gequbao.com/music/1823989)、[歌曲宝（试听与下载页）](https://www.gequbao.com/music/60777941)。先确认动画季数；第一项是翻唱。
 
 ## 纯音乐及古典音乐
@@ -202,9 +202,9 @@
 ## 曲目及语种待确认
 
 - [x] 99℃溺亡 - 心华、言和、乐正绫(?)
-- [x] Marry - 待确认
+- [x] Marry - 待确认 【版本待确认】
   - 版本线索 · Top Barry / INDEcompany 是一组候选，清单语种待定。
-- [x] 1376 - 待确认
+- [x] 1376 - 待确认 【版本待确认】
   - 版本线索 · ANU《1376》和理塘丁真《1376 心想事成》为两个候选。
-- [ ] Be Free - 待确认
+- [ ] Be Free - 待确认 【版本待确认】
   - 音源 · [歌曲宝（试听与下载页）](https://www.gequbao.com/music/39714)。尚雯婕《鹿 Be Free》为一个候选，可能与清单《鹿》重复。
